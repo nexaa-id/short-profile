@@ -60,8 +60,9 @@ Saran, *pull request*, atau *issue* sangat disambut baik, terutama dari rekan-re
 > *“Knowing is not enough; we must apply. Willing is not enough; we must do.” - Bruce Lee (Diadaptasi untuk filosofi hacker: Analisis saja tidak cukup, kita harus menguji.)*
 
 **Connect with me:**
-* [https://www.tiktok.com/@nexatech86?_t=ZS-90gX4O1QfVg&_r=1]
-* [https://www.facebook.com/share/1EgFdp9JHi/]
+* **Tiktok:** https://www.tiktok.com/@nexatech86?_t=ZS-90gX4O1QfVg&_r=1
+* **Facebook:** https://www.facebook.com/share/1EgFdp9JHi/
+* **Instagram:** https://www.instagram.com/nexaaploit?igsh=MWRkMWdxZjNvcXg0ZA==
 * **Email:** nexaatech86@gmail.com
 
 ⭐️ **Jangan ragu untuk memberikan bintang jika Anda menyukai proyek ini!**
